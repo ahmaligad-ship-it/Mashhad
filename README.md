@@ -1,13 +1,14 @@
-# مقصّ (Maqass)
+# مشهد (Mashhad)
 
-Arabic, dark-theme Android video editor. Personal app by Ahmed Gad. No source code is published.
+Arabic, dark-theme Android video editor. Personal app by Ahmed Gad. No source code is published. Formerly مقصّ (Maqass), renamed to مشهد (Mashhad) in November 2026.
 
-- Version: 1.10.0 (versionCode 22)
+- Version: 1.12.1 (versionCode 25)
 - Package: com.ahmedgad.maqass
 - Android: minSdk 29 (Android 10), targetSdk 34
 - Permissions: INTERNET and network state (Gemini assistant), RECORD_AUDIO (voice recording), READ_MEDIA_AUDIO (music), foreground service for export, notifications (export progress)
 - Signing: release key, certificate "Maqass, Ahmed Gad", SHA-256 FFD9979CC7C14FD9FB3B6AD982F37D1E15D2B64E6D19DE1A6E94A19610677FB9 (APK signature scheme v2)
-- File: Maqass-1.10.0.apk (8,644,733 bytes)
+- File: Mashhad-1.12.1_0_oq9p.apk (8,773,941 bytes)
+- Latest release: https://github.com/ahmaligad-ship-it/Mashhad/releases/tag/v1.12.1
 
 ## Features
 - Timeline editing: trim and split clips, add clips and images, reorder.
@@ -24,7 +25,7 @@ Arabic, dark-theme Android video editor. Personal app by Ahmed Gad. No source co
 
 ## Install
 1. Allow installing from your browser or file app.
-2. Open Maqass-1.10.0.apk and install.
+2. Open Mashhad-1.12.1_0_oq9p.apk and install.
 
 ## Verify
-apksigner verify --print-certs Maqass-1.10.0.apk, then compare the SHA-256 above.
+apksigner verify --print-certs Mashhad-1.12.1_0_oq9p.apk, then compare the SHA-256 above.
